@@ -7,3 +7,9 @@ nx-preset-node
 nx-preset-react
 nx-preset-typescript
 nx-preset-vue
+.env
+.envrc
+.claude/
+.playwright-mcp/
+.nx/
+.pnpm-store/
